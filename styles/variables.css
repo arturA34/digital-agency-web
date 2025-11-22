@@ -1,0 +1,18 @@
+:root {
+  --color-text-title: #FFF;
+  --color-accent: #9EFF00;
+  --color-text: #E6E6E6;
+  --color-background: #1A1A1A;
+  --active-nav-link-color: #262626;
+  --button-text-color: #262626;
+  --defolt-border: 2px solid #262626;
+  --hero__subtitle-color: #98989A;
+  --hero__subtitle-accent-color: #262626;
+  --container-width: 1596px;
+  --defolt-border-radius: 8px;
+  --defolt-text-size: 18px;
+  --h1-size: 68px;
+  --h2-size: 48px;
+  --h3-size: 30px;
+  --h4-size: 26px;
+}
